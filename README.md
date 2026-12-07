@@ -311,3 +311,7 @@ which is a deployed instance. To point it at a local one, pass
 ## License
 
 Apache-2.0. See `LICENSE.md`.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/viewflare](https://vkrishna04.me/projects/viewflare).

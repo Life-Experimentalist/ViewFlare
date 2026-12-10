@@ -7,5 +7,6 @@ User-agent: *
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://counter.vkrishna04.me/sitemap.xml

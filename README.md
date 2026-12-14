@@ -315,3 +315,5 @@ Apache-2.0. See `LICENSE.md`.
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/viewflare](https://vkrishna04.me/projects/viewflare).
+
+More projects: https://vkrishna04.me/projects
